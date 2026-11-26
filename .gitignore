@@ -1,0 +1,15 @@
+# Miljøvariabler
+.env
+
+# WordPress' egne filer (genereres af Docker)
+wp-content/
+
+# Node og build
+node_modules/
+joist-builder/build/
+
+# System og editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
