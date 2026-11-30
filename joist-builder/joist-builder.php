@@ -23,3 +23,4 @@ define( 'JOIST_URL', plugin_dir_url( __FILE__ ) );
 require_once JOIST_PATH. 'includes/admin-page.php';
 require_once JOIST_PATH. 'includes/assets.php';
 require_once JOIST_PATH. 'includes/rest-api.php';
+require_once JOIST_PATH. 'includes/shortcode.php';
