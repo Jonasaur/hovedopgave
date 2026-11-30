@@ -3,7 +3,7 @@ name: hovedopgave
 services:
   db:
     image: mariadb:11.4
-    restart: "no"            # starter IKKE automatisk når Docker starter
+    restart: "no"          
     environment:
       MARIADB_DATABASE: ${DB_NAME}
       MARIADB_USER: ${DB_USER}
@@ -32,9 +32,7 @@ services:
         define('WP_ENVIRONMENT_TYPE', 'local');
         define('DISABLE_WP_CRON', true);
     volumes:
-      # WordPress' egne filer (plugins, themes, uploads, debug.log) – ignoreres af Git
       - ./wp-content:/var/www/html/wp-content
-      # Dit plugin – det er denne mappe, du arbejder i
       - ./joist-builder:/var/www/html/wp-content/plugins/joist-builder
       - ./uploads.ini:/usr/local/etc/php/conf.d/uploads.ini
 

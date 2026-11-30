@@ -1,0 +1,27 @@
+{
+  "name": "hovedopgave",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "wp-scripts build",
+    "start": "wp-scripts start"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jonasaur/hovedopgave.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Jonasaur/hovedopgave/issues"
+  },
+  "homepage": "https://github.com/Jonasaur/hovedopgave#readme",
+  "devDependencies": {
+    "@wordpress/scripts": "^35.0.0"
+  },
+  "dependencies": {
+    "@wordpress/element": "^10.2.0"
+  }
+}
